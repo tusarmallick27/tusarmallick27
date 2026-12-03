@@ -1,75 +1,198 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,25:111827,55:312E81,80:1D4ED8,100:020617&text=TUSAR%20MALLICK&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=ASPIRING%20SOFTWARE%20DEVELOPER%20%7C%20AI%2FML&descSize=15&descAlignY=60"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=23&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=ASPIRING+SOFTWARE+DEVELOPER;FIRST+YEAR+B.TECH+CSE+AIML;AI+%26+MACHINE+LEARNING+ENTHUSIAST;BUILDING+IDEAS+INTO+REALITY;THINK.+CODE.+INNOVATE."/>BUILD • LEARN • INNOVATE
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C3AED,100:00E5FF&height=3" width="100%"/></div>👨‍💻 About Me
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,20:0F172A,45:312E81,70:1D4ED8,100:06B6D4&text=TUSAR%20MALLICK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descAlignY=58" width="100%"/>
 
-🎓 First-year B.Tech student specializing in Computer Science & Engineering (AIML).
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=850&lines=ASPIRING+SOFTWARE+DEVELOPER;AI+%2F+MACHINE+LEARNING+ENTHUSIAST;FIRST+YEAR+B.TECH+CSE+AIML;TURNING+IMAGINATION+INTO+INNOVATION;THINK.+BUILD.+BREAK.+REBUILD." />
 
-💻 Interested in software development, artificial intelligence, and modern web technologies.
+<br/>
 
-🌱 Currently learning and improving my programming and development skills.
+<img src="https://img.shields.io/badge/BUILD-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/LEARN-312E81?style=for-the-badge&logo=bookstack&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/INNOVATE-1D4ED8?style=for-the-badge&logo=rocket&logoColor=FFFFFF"/>
 
-🚀 Building practical projects and exploring AI-powered development workflows.
+<br/><br/>
 
-🏆 Participated in Smart India Hackathon (SIH).
+### ⚡ WELCOME TO MY DIGITAL UNIVERSE
 
-🧠 Interested in the intersection of business, technology, and product development.
+*Where creativity meets technology, and ideas become reality.*
 
-🤝 Always open to learning, collaboration, and new opportunities.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:7C3AED,100:00E5FF" width="100%"/>
 
----
+</div>
 
-🌐 Connect With Me
+# ◈ 01 — THE DEVELOPER
 
-<div align="center"><a href="https://www.instagram.com/mystnx.tusar_/"><img src="https://img.shields.io/badge/Instagram-@mystnx.tusar_-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/tusar-mallick-07a149430/"><img src="https://img.shields.io/badge/LinkedIn-Tusar_Mallick-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mallicktusar2007@gmail.com"><img src="https://img.shields.io/badge/Email-mallicktusar2007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img align="right" width="290" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
 
-</div>---
+### 👨‍💻 About Me
 
-🛠️ Tech Stack & Tools
+Hey! I'm **Tusar Mallick**, an aspiring software developer passionate about building technology that makes a difference.
 
-💻 Programming Languages
+- 🎓 First-year B.Tech student — CSE (AI/ML).
+- 💻 Exploring software development and modern web technologies.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 🚀 Building practical projects and experimenting with AI-powered workflows.
+- 🏆 Participated in Smart India Hackathon (SIH).
+- 🧠 Interested in business, technology and product development.
+- 🤝 Always ready to learn, collaborate and innovate.
 
-<div align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,python"/></div>🌐 Development & Design
-
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma"/></div>⚙️ Tools & Platforms
-
-<div align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,firebase"/></div>🤖 AI Tools
-
-<div align="center"><img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/></div>---
-
-🚀 Featured Projects
-
-Project| Description| Status
-🎙️ Mivo| An AI-powered voice notes application that converts spoken thoughts into text and helps organize ideas, business notes, and to-do lists.| 🟡 In Development
-🪔 Diwali Greeting Website| An interactive festive experience featuring personalized greeting cards, interactive diyas, a digital rangoli studio, festive music, fireworks, and confetti.| 🟢 Deployed
-☕ CafeOS| A digital cafe management experience designed to simplify cafe operations and provide customers with a QR-based menu experience.| 🔵 Built
+<br clear="right"/>
 
 ---
 
-🏆 Achievements & Experience
+# ◈ 02 — MY TECH ARMOURY
 
-- Participated in Smart India Hackathon (SIH) as a first-year engineering student.
-- Building practical web applications and experimenting with AI-powered features.
-- Exploring modern development tools, backend services, and deployment workflows.
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark"/>
+
+### 🌐 Development & Design
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma&theme=dark"/>
+
+### ⚙️ Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,firebase&theme=dark"/>
+
+### 🤖 AI Ecosystem
+
+<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+
+</div>
 
 ---
 
-🎯 Current Goals
+# ◈ 03 — PROJECTS FROM MY LAB
 
-- Strengthen my programming fundamentals.
-- Improve my full-stack development skills.
-- Learn more about Artificial Intelligence and Machine Learning.
-- Build useful, real-world projects.
-- Contribute to open-source projects and collaborate with developers.
+<div align="center">
+
+### 🚀 BUILDING IDEAS INTO REALITY
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ MIVO
+
+<img src="https://img.shields.io/badge/AI_POWERED-7C3AED?style=flat-square"/>
+
+An intelligent voice-notes application that transforms spoken thoughts into organized text, ideas, business notes and to-do lists.
+
+**Status:** In Development
+
+</td>
+<td width="50%" valign="top">
+
+### 🪔 DIWALI GREETING WEBSITE
+
+<img src="https://img.shields.io/badge/DEPLOYED-16A34A?style=flat-square"/>
+
+An interactive festive experience featuring personalized greeting cards, digital diyas, rangoli studio, festive music, fireworks and confetti.
+
+**Status:** Deployed
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### ☕ CAFEOS
+
+<img src="https://img.shields.io/badge/BUILT-2563EB?style=flat-square"/>
+
+A digital cafe management experience designed to simplify cafe operations and provide customers with a modern QR-based menu experience.
+
+**Status:** Built
+
+</td>
+</tr>
+</table>
 
 ---
 
-💡 Developer Quote
+# ◈ 04 — HACKATHON & EXPERIENCE
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=GREAT+THINGS+ARE+BUILT+ONE+LINE+AT+A+TIME."/>Think. Code. Debug. Learn. Repeat.
+<div align="center">
 
-</div>---
+<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-SIH-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white"/>
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=THANKS+FOR+VISITING+MY+DEVELOPER+SPACE;KEEP+EXPLORING+%7C+KEEP+BUILDING+%7C+KEEP+INNOVATING"/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:312E81,65:1D4ED8,100:00E5FF&height=180&section=footer&animation=twinkling"/></div>
+### 🏆 THINK BEYOND THE ORDINARY
+
+- Participated in Smart India Hackathon (SIH).
+- Exploring innovative solutions through technology.
+- Experimenting with AI-powered applications.
+- Developing practical web projects.
+- Learning modern deployment and backend workflows.
+
+</div>
+
+---
+
+# ◈ 05 — CURRENT MISSION
+
+<div align="center">
+
+| MISSION | OBJECTIVE |
+|:---|:---|
+| 🧠 Programming | Master programming fundamentals |
+| 🌐 Development | Improve full-stack development skills |
+| 🤖 AI/ML | Explore intelligent technologies |
+| 🚀 Projects | Build real-world applications |
+| 🌍 Open Source | Collaborate with developers |
+
+</div>
+
+---
+
+# ◈ 06 — DEVELOPER ACTIVITY
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=020617&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/>
+
+</div>
+
+---
+
+# ◈ 07 — CONNECT TO MY NETWORK
+
+<div align="center">
+
+### LET'S BUILD SOMETHING EXTRAORDINARY.
+
+<a href="https://www.instagram.com/mystnx.tusar_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/tusar-mallick-07a149430/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:mallicktusar2007@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,50:7C3AED,100:00E5FF" width="100%"/>
+
+### 💭 THE DEVELOPER MINDSET
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=GREAT+THINGS+ARE+BUILT+ONE+LINE+AT+A+TIME.;DREAM+BIG.+START+SMALL.+BUILD+FEARLESSLY.;CODE+IS+MY+CANVAS.+INNOVATION+IS+MY+ART."/>
+
+**THINK • CODE • DEBUG • LEARN • REPEAT**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:020617,30:312E81,65:1D4ED8,100:00E5FF&animation=twinkling"/>
+
+<sub>⚡ Crafted with curiosity, creativity and countless lines of code.</sub>
+
+<sub>© TUSAR MALLICK | BUILD • LEARN • INNOVATE</sub>
+
+</div>
