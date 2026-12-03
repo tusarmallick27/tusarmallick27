@@ -1,198 +1,234 @@
-<div align="center">
+<div align="center"><!-- ═══════════════════════════════════════════ --><!--             TUSAR MALLICK                    --><!--          FUTURISTIC HERO SECTION             --><!-- ═══════════════════════════════════════════ --><img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:020617,15:111827,35:312E81,60:1D4ED8,80:4F46E5,100:020617&text=TUSAR%20MALLICK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=ASPIRING%20SOFTWARE%20DEVELOPER%20%7C%20AI%2FML&descSize=17&descAlignY=60" width="100%"/><br/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=24&duration=2300&pause=700&color=00E5FF&center=true&vCenter=true&width=850&lines=ASPIRING+SOFTWARE+DEVELOPER;FIRST+YEAR+B.TECH+CSE+AIML;AI+%26+MACHINE+LEARNING+ENTHUSIAST;BUILDING+IDEAS+INTO+REALITY;THINK.+CODE.+INNOVATE."/><br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,20:0F172A,45:312E81,70:1D4ED8,100:06B6D4&text=TUSAR%20MALLICK&fontSize=55&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=THE%20MIND%20BEHIND%20THE%20CODE&descSize=17&descAlignY=58" width="100%"/>
+<img src="https://img.shields.io/badge/BUILD-LEARN-INNOVATE-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/HACKOVER%20FLAME-DEVELOPER%20EDITION-7C3AED?style=for-the-badge&logo=github&logoColor=white"/><br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=850&lines=ASPIRING+SOFTWARE+DEVELOPER;AI+%2F+MACHINE+LEARNING+ENTHUSIAST;FIRST+YEAR+B.TECH+CSE+AIML;TURNING+IMAGINATION+INTO+INNOVATION;THINK.+BUILD.+BREAK.+REBUILD." />
+⚡ WELCOME TO MY DIGITAL UNIVERSE
 
-<br/>
+Where creativity meets technology, and ideas become reality.
 
-<img src="https://img.shields.io/badge/BUILD-0F172A?style=for-the-badge&logo=github&logoColor=00E5FF"/>
-<img src="https://img.shields.io/badge/LEARN-312E81?style=for-the-badge&logo=bookstack&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/INNOVATE-1D4ED8?style=for-the-badge&logo=rocket&logoColor=FFFFFF"/>
+<br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C3AED,100:00E5FF&height=4" width="90%"/></div><!-- ═══════════════════════════════════════════ --><!--                  ABOUT ME                    --><!-- ═══════════════════════════════════════════ -->◈ 01 — THE DEVELOPER
 
-<br/><br/>
+👨‍💻 About Me
 
-### ⚡ WELCOME TO MY DIGITAL UNIVERSE
-
-*Where creativity meets technology, and ideas become reality.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00E5FF,50:7C3AED,100:00E5FF" width="100%"/>
-
-</div>
-
-# ◈ 01 — THE DEVELOPER
-
-<img align="right" width="290" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
-
-### 👨‍💻 About Me
-
-Hey! I'm **Tusar Mallick**, an aspiring software developer passionate about building technology that makes a difference.
-
-- 🎓 First-year B.Tech student — CSE (AI/ML).
-- 💻 Exploring software development and modern web technologies.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 🚀 Building practical projects and experimenting with AI-powered workflows.
-- 🏆 Participated in Smart India Hackathon (SIH).
-- 🧠 Interested in business, technology and product development.
-- 🤝 Always ready to learn, collaborate and innovate.
-
-<br clear="right"/>
-
----
-
-# ◈ 02 — MY TECH ARMOURY
-
-<div align="center">
-
-### 💻 Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark"/>
-
-### 🌐 Development & Design
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma&theme=dark"/>
-
-### ⚙️ Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,firebase&theme=dark"/>
-
-### 🤖 AI Ecosystem
-
-<img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-
-</div>
-
----
-
-# ◈ 03 — PROJECTS FROM MY LAB
-
-<div align="center">
-
-### 🚀 BUILDING IDEAS INTO REALITY
-
-</div>
+Hey! I'm Tusar Mallick, an aspiring software developer passionate about building technology that makes a difference.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="65%" valign="top">🎓 First-year B.Tech student specializing in Computer Science & Engineering (AIML).
 
-### 🎙️ MIVO
+💻 Interested in software development, artificial intelligence, and modern web technologies.
 
-<img src="https://img.shields.io/badge/AI_POWERED-7C3AED?style=flat-square"/>
+🌱 Currently learning and improving my programming and development skills.
 
-An intelligent voice-notes application that transforms spoken thoughts into organized text, ideas, business notes and to-do lists.
+🚀 Building practical projects and exploring AI-powered development workflows.
 
-**Status:** In Development
+🏆 Participated in Smart India Hackathon (SIH).
+
+🧠 Interested in the intersection of business, technology, and product development.
+
+🤝 Always open to learning, collaboration, and new opportunities.
 
 </td>
-<td width="50%" valign="top">
+<td width="35%" align="center" valign="middle"><img src="https://skillicons.dev/icons?i=python,cpp,java,react,github,aws&theme=dark" width="180"/><br/><br/>
 
-### 🪔 DIWALI GREETING WEBSITE
+THINK
 
-<img src="https://img.shields.io/badge/DEPLOYED-16A34A?style=flat-square"/>
+CODE
 
-An interactive festive experience featuring personalized greeting cards, digital diyas, rangoli studio, festive music, fireworks and confetti.
-
-**Status:** Deployed
+INNOVATE
 
 </td>
 </tr>
+</table>---
+
+<!-- ═══════════════════════════════════════════ --><!--                  CONNECT                     --><!-- ═══════════════════════════════════════════ -->◈ 02 — CONNECT TO MY NETWORK
+
+<div align="center"><a href="https://www.instagram.com/mystnx.tusar_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-@mystnx.tusar_-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a><a href="https://www.linkedin.com/in/tusar-mallick-07a149430/">
+<img src="https://img.shields.io/badge/LINKEDIN-TUSAR%20MALLICK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a><a href="mailto:mallicktusar2007@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a><a href="https://github.com/tusarmallick27">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a></div>---
+
+<!-- ═══════════════════════════════════════════ --><!--                TECH ARMOURY                  --><!-- ═══════════════════════════════════════════ -->◈ 03 — MY TECH ARMOURY
+
+<div align="center">💻 PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark"/><br/><br/>
+
+🌐 DEVELOPMENT & DESIGN
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma&theme=dark"/><br/><br/>
+
+⚙️ TOOLS & PLATFORMS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,firebase&theme=dark"/><br/><br/>
+
+🤖 AI ECOSYSTEM
+
+<img src="https://img.shields.io/badge/GOOGLE%20AI%20STUDIO-4285F4?style=for-the-badge&logo=google&logoColor=white"/><img src="https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/></div>---
+
+<!-- ═══════════════════════════════════════════ --><!--              FEATURED PROJECTS               --><!-- ═══════════════════════════════════════════ -->◈ 04 — PROJECTS FROM MY LAB
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=750&lines=FOUR+PROJECTS.+FOUR+IDEAS.+ONE+VISION.;BUILDING+IDEAS+INTO+REALITY."/><br/>Exploring technology through practical projects and meaningful digital experiences.
+
+</div><br/><!-- PROJECT 01 --><table>
 <tr>
-<td colspan="2" valign="top">
+<td width="100%"><div align="center">🚀 01 — TECHBUDDY
 
-### ☕ CAFEOS
+BRIDGING GENERATIONS THROUGH TECHNOLOGY
 
-<img src="https://img.shields.io/badge/BUILT-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/PROJECT-01-00BFFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=for-the-badge"/></div>About the Project
 
-A digital cafe management experience designed to simplify cafe operations and provide customers with a modern QR-based menu experience.
+TechBuddy is a digital platform designed to connect seniors with tech-savvy college students who can help them navigate everyday technology and digital tasks.
 
-**Status:** Built
+Core Concept
 
-</td>
+- 🤝 Connecting seniors and student tech buddies.
+- 💻 Digital assistance and technology guidance.
+- 🌐 Remote support experience.
+- 👥 Dedicated senior and student experiences.
+- 🛡️ Safety-focused platform experience.
+
+<div align="center"><a href="https://techbuddy-web-inky.vercel.app/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-OPEN%20TECHBUDDY-00BFFF?style=for-the-badge"/>
+</a><a href="https://github.com/tusarmallick27/techbuddy-web">
+<img src="https://img.shields.io/badge/⌘%20SOURCE%20CODE-GITHUB-181717?style=for-the-badge&logo=github"/>
+</a></div></td>
 </tr>
-</table>
+</table><br/><!-- PROJECT 02 --><table>
+<tr>
+<td width="100%"><div align="center">🛡️ 02 — COMMUNITYGUARD
 
----
+BUILDING SAFER, STRONGER COMMUNITIES
 
-# ◈ 04 — HACKATHON & EXPERIENCE
+<img src="https://img.shields.io/badge/PROJECT-02-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=for-the-badge"/></div>About the Project
 
-<div align="center">
+CommunityGuard is a digital platform built around improving community safety, awareness, and digital connectivity.
 
-<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-SIH-7C3AED?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+Core Concept
 
-### 🏆 THINK BEYOND THE ORDINARY
+- 🛡️ Community-focused digital experience.
+- 🌐 Modern and accessible interface.
+- 📱 Responsive website experience.
+- 🤝 Encouraging stronger community connections.
+- ⚡ Deployed web application.
 
-- Participated in Smart India Hackathon (SIH).
+<div align="center"><a href="https://communityguard-one.vercel.app/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-OPEN%20COMMUNITYGUARD-7C3AED?style=for-the-badge"/>
+</a><a href="https://github.com/tusarmallick27/community-guard">
+<img src="https://img.shields.io/badge/⌘%20SOURCE%20CODE-GITHUB-181717?style=for-the-badge&logo=github"/>
+</a></div></td>
+</tr>
+</table><br/><!-- PROJECT 03 --><table>
+<tr>
+<td width="100%"><div align="center">🌱 03 — ECOTRACK
+
+TRACK YOUR IMPACT. PROTECT OUR PLANET.
+
+<img src="https://img.shields.io/badge/PROJECT-03-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=for-the-badge"/></div>About the Project
+
+EcoTrack is a sustainability-focused digital platform designed to encourage eco-friendly habits, environmental awareness, and responsible living.
+
+Core Concept
+
+- 🌱 Promoting environmentally responsible habits.
+- 🌍 Environmental awareness.
+- ♻️ Encouraging waste reduction and responsible consumption.
+- 📊 Sustainability and impact-tracking concept.
+- 💻 Modern web experience.
+
+<div align="center"><a href="https://eco-track-bjj9j2u4p-tusar-mallick.vercel.app/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-OPEN%20ECOTRACK-16A34A?style=for-the-badge"/>
+</a><a href="https://github.com/tusarmallick27/Eco-Track">
+<img src="https://img.shields.io/badge/⌘%20SOURCE%20CODE-GITHUB-181717?style=for-the-badge&logo=github"/>
+</a></div></td>
+</tr>
+</table><br/><!-- PROJECT 04 --><table>
+<tr>
+<td width="100%"><div align="center">♿ 04 — ACCESSORA
+
+YOUR CITY. WITHOUT BARRIERS.
+
+<img src="https://img.shields.io/badge/PROJECT-04-06B6D4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-LIVE-22C55E?style=for-the-badge"/></div>About the Project
+
+ACCESSORA is an AI-powered Civic Accessibility Intelligence Network designed to help people discover accessible places, navigate inclusive routes, report physical barriers, and support more accessible cities.
+
+Core Features
+
+- 🗺️ Accessibility Intelligence Map.
+- 🤖 ACCESSORA VISION — AI-assisted barrier observations.
+- 🧭 Inclusive Route Planner.
+- 📢 Community Barrier Reporting.
+- 🏛️ Municipal Authority Console.
+- 📊 Civic Intelligence Dashboard.
+- 🌍 Interactive Impact Mode.
+
+Innovation Focus
+
+Bringing together AI-assisted observations, mapping, community participation, and civic technology to support inclusive urban mobility.
+
+<div align="center"><a href="https://accessora-two.vercel.app/">
+<img src="https://img.shields.io/badge/🌐%20LIVE%20WEBSITE-EXPLORE%20ACCESSORA-06B6D4?style=for-the-badge"/>
+</a><a href="https://github.com/tusarmallick27/Accessora">
+<img src="https://img.shields.io/badge/⌘%20SOURCE%20CODE-GITHUB-181717?style=for-the-badge&logo=github"/>
+</a></div></td>
+</tr>
+</table><div align="center">⚡ FOUR PROJECTS. ONE DEVELOPER JOURNEY.
+
+</div>---
+
+<!-- ═══════════════════════════════════════════ --><!--                ACHIEVEMENTS                  --><!-- ═══════════════════════════════════════════ -->◈ 05 — HACKATHON & EXPERIENCE
+
+<div align="center"><img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-SIH-7C3AED?style=for-the-badge&logo=github&logoColor=white"/><br/><br/>
+
+🏆 THINK BEYOND THE ORDINARY
+
+</div>- Participated in Smart India Hackathon (SIH) as a first-year engineering student.
 - Exploring innovative solutions through technology.
 - Experimenting with AI-powered applications.
 - Developing practical web projects.
 - Learning modern deployment and backend workflows.
 
-</div>
+---
+
+<!-- ═══════════════════════════════════════════ --><!--                 CURRENT GOALS                --><!-- ═══════════════════════════════════════════ -->◈ 06 — CURRENT MISSION
+
+MISSION| OBJECTIVE
+🧠 Programming| Strengthen programming fundamentals
+🌐 Development| Improve full-stack development skills
+🤖 AI/ML| Explore Artificial Intelligence and Machine Learning
+🚀 Projects| Build useful, real-world applications
+🌍 Open Source| Collaborate with developers
 
 ---
 
-# ◈ 05 — CURRENT MISSION
+<!-- ═══════════════════════════════════════════ --><!--                 MINDSET                      --><!-- ═══════════════════════════════════════════ -->◈ 07 — THE DEVELOPER MINDSET
 
-<div align="center">
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=850&lines=GREAT+THINGS+ARE+BUILT+ONE+LINE+AT+A+TIME.;INNOVATION+STARTS+WITH+AN+IDEA.;DREAM+BIG.+BUILD+SMART.+KEEP+GROWING."/><br/><br/>
 
-| MISSION | OBJECTIVE |
-|:---|:---|
-| 🧠 Programming | Master programming fundamentals |
-| 🌐 Development | Improve full-stack development skills |
-| 🤖 AI/ML | Explore intelligent technologies |
-| 🚀 Projects | Build real-world applications |
-| 🌍 Open Source | Collaborate with developers |
+THINK • CODE • DEBUG • LEARN • REPEAT
 
-</div>
+<br/>Every project starts with curiosity. Every improvement starts with learning.
 
----
+<br/><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:7C3AED,100:00E5FF&height=4" width="85%"/></div>---
 
-# ◈ 06 — DEVELOPER ACTIVITY
+<!-- ═══════════════════════════════════════════ --><!--                  FOOTER                      --><!-- ═══════════════════════════════════════════ --><div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=850&lines=THANKS+FOR+VISITING+MY+DIGITAL+UNIVERSE;KEEP+EXPLORING+%7C+KEEP+BUILDING;KEEP+INNOVATING+%7C+NEVER+STOP+LEARNING"/><br/><br/>
 
-<div align="center">
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00E5FF?style=for-the-badge"/><img src="https://img.shields.io/badge/MINDSET-INNOVATION-7C3AED?style=for-the-badge"/><br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=020617&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/>
+TUSAR MALLICK
 
-</div>
+Aspiring Software Developer | AI/ML Enthusiast
 
----
+<br/>BUILD • LEARN • INNOVATE
 
-# ◈ 07 — CONNECT TO MY NETWORK
-
-<div align="center">
-
-### LET'S BUILD SOMETHING EXTRAORDINARY.
-
-<a href="https://www.instagram.com/mystnx.tusar_/">
-<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/tusar-mallick-07a149430/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mallicktusar2007@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:00E5FF,50:7C3AED,100:00E5FF" width="100%"/>
-
-### 💭 THE DEVELOPER MINDSET
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=19&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&lines=GREAT+THINGS+ARE+BUILT+ONE+LINE+AT+A+TIME.;DREAM+BIG.+START+SMALL.+BUILD+FEARLESSLY.;CODE+IS+MY+CANVAS.+INNOVATION+IS+MY+ART."/>
-
-**THINK • CODE • DEBUG • LEARN • REPEAT**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:020617,30:312E81,65:1D4ED8,100:00E5FF&animation=twinkling"/>
-
-<sub>⚡ Crafted with curiosity, creativity and countless lines of code.</sub>
-
-<sub>© TUSAR MALLICK | BUILD • LEARN • INNOVATE</sub>
-
-</div>
+<br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:312E81,55:1D4ED8,80:7C3AED,100:00E5FF&height=190&section=footer&animation=twinkling" width="100%"/></div>
