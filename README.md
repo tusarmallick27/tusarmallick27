@@ -1,6 +1,7 @@
 <div align="center"><!-- 3D FUTURISTIC HERO --><img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:000000,15:020617,35:172554,55:312E81,75:1D4ED8,90:6D28D9,100:020617&text=TUSAR%20MALLICK&fontSize=58&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=ASPIRING%20SOFTWARE%20DEVELOPER%20%7C%20AI%2FML&descSize=17&descAlignY=58" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=25&duration=2000&pause=500&color=00E5FF&center=true&vCenter=true&width=900&lines=SOFTWARE+DEVELOPER;AI+%2F+ML+ENTHUSIAST;FIRST+YEAR+B.TECH+CSE+AIML;CREATING+THE+FUTURE+WITH+CODE;THINK.+BUILD.+INNOVATE."/><br/><img
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:020617,25:00E5FF,50:7C3AED,75:00E5FF,100:020617" width="90%"/>   ⧫ 𝗪𝗘𝗟𝗖𝗢𝗠𝗘 𝗧𝗢 𝗠𝗬 𝗗𝗜𝗚𝗜𝗧𝗔𝗟 𝗨𝗡𝗜𝗩𝗘𝗥𝗦𝗘 ⧫
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:020617,25:00E5FF,50:7C3AED,75:00E5FF,100:020617" width="90%"/>  
+
 
 Ideas have no limits. Technology has no boundaries.
 
