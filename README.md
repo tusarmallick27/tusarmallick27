@@ -89,6 +89,14 @@ CREATE
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00E5FF,50:7C3AED,100:00E5FF" width="85%"/></div>---
 
+---
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Pratik-dotcom-11&theme=tokyonight&hide_border=true" />
+</p>
+
+___
+
 <div align="center">🏆 ACHIEVEMENTS & EXPERIENCE
 
 <img src="https://img.shields.io/badge/SMART%20INDIA%20HACKATHON-SIH-7C3AED?style=for-the-badge"/></div>- Participated in Smart India Hackathon (SIH) as a first-year engineering student.
