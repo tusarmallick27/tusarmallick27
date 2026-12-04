@@ -87,15 +87,8 @@ CREATE
 <img src="https://img.shields.io/badge/04%20%E2%80%A2%20ACCESSORA-EXPLORE%20PROJECT-06B6D4?style=for-the-badge"/>
 </a><br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00E5FF,50:7C3AED,100:00E5FF" width="85%"/></div>---
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00E5FF,50:7C3AED,100:00E5FF" width="85%"/></div>
 
----
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Pratik-dotcom-11&theme=tokyonight&hide_border=true" />
-</p>
-
-___
 
 <div align="center">🏆 ACHIEVEMENTS & EXPERIENCE
 
