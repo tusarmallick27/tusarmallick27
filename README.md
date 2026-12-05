@@ -65,27 +65,6 @@ Let's connect, collaborate and create something extraordinary.
 <img src="https://img.shields.io/badge/GOOGLE%20AI%20STUDIO-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/CLAUDE-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/></div>---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:020617,25:00E5FF,50:7C3AED,75:00E5FF,100:020617" width="100%"/>◈ GITHUB STATISTICS
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=16&duration=2200&pause=800&color=00E5FF&center=true&vCenter=true&width=650&lines=LIVE+DEVELOPMENT+ACTIVITY;EVERY+COMMIT+COUNTS;TRACKING+THE+CODING+JOURNEY"/><br/>🔥 CONTRIBUTION STREAK
-
-<img width="96%" src="https://github-readme-streak-stats.demolab.com?user=tusarmallick27&theme=dark&hide_border=true&background=0D1117&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF&sideLabels=C4B5FD&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF"/><br/><br/>
-
-⚡ DEVELOPER PERFORMANCE
-
-<img width="96%" src="https://github-readme-stats.vercel.app/api?username=tusarmallick27&show_icons=true&include_all_commits=true&theme=github_dark&bg_color=0D1117&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=30363D&rank_icon=github"/><br/><br/>
-
-💻 LANGUAGE DISTRIBUTION
-
-<img width="75%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=compact&langs_count=8&theme=github_dark&bg_color=0D1117&title_color=00E5FF&text_color=FFFFFF&border_color=30363D"/><br/><br/>
-
-🌌 CONTRIBUTION MATRIX
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=0D1117&color=00E5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/><br/><br/>
-
-🐍 CONTRIBUTION JOURNEY
-
-<img width="100%" src="https://raw.githubusercontent.com/tusarmallick27/tusarmallick27/output/github-snake.svg" alt="GitHub contribution snake animation"/><br/><img src="https://img.shields.io/badge/STATUS-ACTIVELY%20BUILDING-00E5FF?style=for-the-badge&logo=github&logoColor=black"/></div>---
 
 <div align="center">◈ ACHIEVEMENTS & EXPERIENCE
 
