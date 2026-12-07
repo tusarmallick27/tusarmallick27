@@ -78,7 +78,16 @@ Let's connect, collaborate and create something extraordinary.
 
 📊 LIVE CONTRIBUTION ACTIVITY
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+
+<div align="center">
+
+## 📊 LIVE CONTRIBUTION ACTIVITY
+
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
+
+</div>
+
 
 🐍 CONTRIBUTION SNAKE ANIMATION
 
