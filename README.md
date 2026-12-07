@@ -67,7 +67,6 @@ Let's connect, collaborate and create something extraordinary.
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=19&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=750&lines=ANALYZING+DEVELOPER+ACTIVITY;TRACKING+CODE+CONTRIBUTIONS;MEASURING+CONSISTENCY;WELCOME+TO+MY+GITHUB+ANALYTICS"/><br/>
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF" width="100%"/>
 
 🔥 CONTRIBUTION STREAK & TOTAL CONTRIBUTIONS
 
