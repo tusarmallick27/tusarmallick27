@@ -66,8 +66,11 @@ Let's connect, collaborate and create something extraordinary.
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=19&duration=1800&pause=500&color=00E5FF&center=true&vCenter=true&width=750&lines=ANALYZING+DEVELOPER+ACTIVITY;TRACKING+CODE+CONTRIBUTIONS;MEASURING+CONSISTENCY;WELCOME+TO+MY+GITHUB+ANALYTICS"/><br/>⚡ GITHUB OVERVIEW
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tusarmallick27&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF&rank_icon=github"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF"/><br/><br/>
+<img src="https://github-readme-stats.vercel.app/api?username=tusarmallick27&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=FFFFFF" width="100%"/>
 
 🔥 CONTRIBUTION STREAK & TOTAL CONTRIBUTIONS
 
@@ -75,7 +78,7 @@ Let's connect, collaborate and create something extraordinary.
 
 📊 LIVE CONTRIBUTION ACTIVITY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=020617&color=00E5FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY"/><br/><br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 🐍 CONTRIBUTION SNAKE ANIMATION
 
