@@ -1,7 +1,9 @@
 
 name: Generate GitHub Profile Statistics
 
-on:
+on:concurrency:
+  group: profile-assets-main
+  cancel-in-progress: false
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
