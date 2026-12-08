@@ -24,7 +24,6 @@
 
 <div align="center">
 
-<img src="./assets/tusar-pixel-world.gif" width="100%" alt="Animated pixel-art developer workspace" />
 
 <p align="center">
   <img src="tusar-pixel-world.gif"
