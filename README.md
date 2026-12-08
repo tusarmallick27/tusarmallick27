@@ -24,7 +24,6 @@
 
 <div align="center">
 
-
 <p align="center">
   <img src="tusar-pixel-world.gif"
        alt="Tusar Pixel World"
