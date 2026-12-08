@@ -27,8 +27,8 @@
 <img src="./assets/tusar-pixel-world.gif" width="100%" alt="Animated pixel-art developer workspace" />
 
 <p align="center">
-  <img src="profile-banner.png" 
-       alt="My Banner"
+  <img src="tusar-pixel-world.gif"
+       alt="Tusar Pixel World"
        width="100%" />
 </p>
 
