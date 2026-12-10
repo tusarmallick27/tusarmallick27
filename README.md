@@ -167,7 +167,7 @@ I enjoy exploring technology, experimenting with new tools and turning creative 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:172B27,30:536B48,65:C18A63,100:D8CBAA" width="85%" />
 
-### 𝗧𝗨𝗦𝗔𝗥 𝗠𝗔𝗟𝗟𝗜𝗖𝗞
+### 𝗧𝗨𝗦𝗔𝗥 𝗠𝗔𝗟𝗟𝗜𝗖K
 
 **ASPIRING SOFTWARE DEVELOPER · AI/ML ENTHUSIAST**
 
