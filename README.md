@@ -65,7 +65,21 @@ CURRENTLY EXPLORING
 
 ◈ GITHUB PERFORMANCE
 
-<img src="https://github-readme-stats.vercel.app/api?username=tusarmallick27&show_icons=true&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&icon_color=C18A63&ring_color=C18A63&include_all_commits=true" width="95%" /><br/>◈ CONTRIBUTION STREAK
+
+<div align="center">
+
+### ◈ GITHUB PERFORMANCE DASHBOARD
+
+<img src="https://github-stats-extended.vercel.app/api?username=tusarmallick27&show_icons=true&include_all_commits=true&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&icon_color=C18A63" width="95%" alt="GitHub Performance"/>
+
+<br/>
+
+### ◈ MOST USED LANGUAGES
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tusarmallick27&layout=donut-vertical&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&langs_count=8" height="230" alt="Most Used Languages"/>
+
+</div>
+ /><br/>◈ CONTRIBUTION STREAK
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=tusarmallick27&theme=transparent&hide_border=true&background=101D19&stroke=536B48&ring=C6A477&fire=C18A63&currStreakLabel=D8CBAA&sideLabels=D8CBAA&dates=9A8055" width="95%" /><br/>◈ LANGUAGE DISTRIBUTION
 
