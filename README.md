@@ -71,7 +71,15 @@ CURRENTLY EXPLORING
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=donut-vertical&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&langs_count=8" height="230"/><br/>◈ CONTRIBUTION ACTIVITY GRAPH
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=101D19&color=D8CBAA&line=C18A63&point=C6A477&area=true&hide_border=true&custom_title=THE%20DEVELOPER%20ACTIVITY%20TIMELINE" width="100%"/></div>---
+
+<div align="center">
+
+### ◈ CONTRIBUTION ACTIVITY TIMELINE
+
+<img src="https://gitshine.com/graph?username=tusarmallick27&bg_color=101D19&color=D8CBAA&line=C18A63&point=C6A477&area=true&hide_border=true&custom_title=THE%20DEVELOPER%20ACTIVITY%20TIMELINE" width="100%" alt="GitHub Contribution Activity Graph"/>
+
+</div>
+
 
 04 — THE CONTRIBUTION UNIVERSE
 
