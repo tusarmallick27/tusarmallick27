@@ -1,176 +1,133 @@
-<div align="center">
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=TUSAR%20MALLICK&fontSize=48&fontColor=D8CBAA&fontAlignY=38&desc=THE%20CREATIVE%20WORKSHOP%20%E2%80%A2%20BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20INNOVATE&descSize=13&descAlignY=60&color=0:101D19,50:233B30,100:536B48" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=17&duration=2000&pause=500&color=C6A477&center=true&vCenter=true&width=850&lines=ASPIRING+SOFTWARE+DEVELOPER;EXPLORING+ARTIFICIAL+INTELLIGENCE;BUILDING+DIGITAL+EXPERIENCES;TURNING+IDEAS+INTO+REALITY;WELCOME+TO+MY+CREATIVE+WORKSHOP" /><br/>B.TECH UNDERGRADUATE · SOFTWARE DEVELOPMENT · AI/ML EXPLORER
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:172B27,28:536B48,62:C18A63,100:D8CBAA" width="100%" />
+"THINK"　✦　"DESIGN"　✦　"DEVELOP"　✦　"INNOVATE"
 
-<br/>
+<br/><img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-233B30?style=for-the-badge&labelColor=101D19"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE%20%26%20AI-536B48?style=for-the-badge&labelColor=101D19"/>
+<img src="https://img.shields.io/badge/MINDSET-CONTINUOUS%20GROWTH-C18A63?style=for-the-badge&labelColor=101D19"/></div>---
 
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=16&duration=2200&pause=600&color=C6A477&center=true&vCenter=true&width=760&lines=THE+CREATIVE+WORKSHOP;A+WORLD+BUILT+WITH+CODE;IDEAS+IN+MOTION;WELCOME+TO+MY+CORNER+OF+TECH" alt="Animated introduction" />
+<div align="center"><img src="tusar-pixel-world.gif" width="100%" alt="Tusar's Pixel World"/>✦ WELCOME TO MY DIGITAL WORKSHOP ✦
 
-# 𝗧𝗨𝗦𝗔𝗥 𝗠𝗔𝗟𝗟𝗜𝗖𝗞
+Where curiosity meets creativity, and ideas become reality.
 
-**ASPIRING SOFTWARE DEVELOPER · AI/ML EXPLORER**
+</div>---
 
-`BUILDING`　·　`LEARNING`　·　`EXPERIMENTING`
-
-<img src="https://img.shields.io/badge/CREATIVITY-CURIOUS-233B30?style=for-the-badge&labelColor=101D19" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-536B48?style=for-the-badge&labelColor=101D19" />
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-9A8055?style=for-the-badge&labelColor=101D19" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:172B27,50:C18A63,100:172B27" width="72%" />
-
-</div>
-
-<div align="center">
-
-<p align="center">
-  <img src="tusar-pixel-world.gif"
-       alt="Tusar Pixel World"
-       width="100%" />
-</p>
-
-<sub>✦ A LITTLE WORLD WHERE IDEAS TURN INTO CODE ✦</sub>
-
-</div>
-
----
+01 — THE CREATOR BEHIND THE CODE
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="60%" valign="top">Hey, I'm Tusar Mallick.
 
-## 𝗔𝗕𝗢𝗨𝗧 𝗠𝗘
+I'm a first-year B.Tech undergraduate student in Computer Science and Engineering.
 
-Hi! I'm **Tusar Mallick**, a first-year B.Tech student specializing in Computer Science & Engineering (AI/ML).
+I enjoy building digital experiences, experimenting with emerging technologies and exploring how software can solve real-world problems.
 
-I enjoy exploring technology, experimenting with new tools and turning creative ideas into practical digital experiences.
+I believe development is more than writing code — it's about transforming ideas into something meaningful.
 
-**Currently exploring**
-- 🌱 Programming and problem-solving
-- 🤖 Artificial Intelligence and Machine Learning
-- 💻 Software and web development
-- 🚀 Building practical projects
-- 🏆 Smart India Hackathon participation
+CURRENTLY EXPLORING
 
-</td>
-<td width="42%" align="center" valign="middle">
+- Artificial Intelligence & Machine Learning
+- Full-Stack Web Development
+- Programming & Problem Solving
+- Modern UI/UX Experiences
+- Software Product Development
+- AI-powered Development Workflows
 
-### MY TOOLKIT
-
-<img src="https://skillicons.dev/icons?i=python,cpp,java,react,github,aws&theme=dark" alt="Technology icons" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=15&duration=1500&pause=450&color=C6A477&center=true&vCenter=true&width=230&lines=THINK;CREATE;EXPERIMENT;BUILD;REPEAT" alt="Creative process" />
+🏆 Smart India Hackathon Participant
 
 </td>
+<td width="40%" align="center" valign="middle">THE CREATIVE PROCESS
+
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=1400&pause=400&color=C6A477&center=true&vCenter=true&width=240&lines=IMAGINE.;DESIGN.;DEVELOP.;EXPERIMENT.;EVOLVE." /><br/><img src="https://skillicons.dev/icons?i=python,cpp,java,react,github,git&theme=dark" /></td>
 </tr>
-</table>
+</table>---
+
+02 — THE TECHNOLOGY ARSENAL
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=15&duration=1800&pause=400&color=C18A63&center=true&vCenter=true&width=600&lines=MY+TOOLS.+MY+ENVIRONMENT.;LEARNING+TODAY.+BUILDING+TOMORROW."/>"01" PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" />"02" WEB DEVELOPMENT & DESIGN
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma&theme=dark" />"03" DEVELOPMENT ENVIRONMENT
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,supabase,mysql&theme=dark" />"04" AI & MODERN TOOLS
+
+<img src="https://img.shields.io/badge/GOOGLE%20AI%20STUDIO-536B48?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/CLAUDE-C18A63?style=for-the-badge&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-233B30?style=for-the-badge&logo=openai&logoColor=white"/></div>---
+
+03 — THE GITHUB COMMAND CENTER
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=1900&pause=450&color=C6A477&center=true&vCenter=true&width=750&lines=LIVE+DEVELOPER+ACTIVITY;EVERY+COMMIT+COUNTS.;EVERY+PROJECT+TELLS+A+STORY."/><br/>◈ PROFILE ACTIVITY TRACKER
+
+<img src="https://komarev.com/ghpvc/?username=tusarmallick27&label=TOTAL%20PROFILE%20VISITS&color=536B48&style=for-the-badge" /><img src="https://img.shields.io/github/followers/tusarmallick27?label=FOLLOWERS&style=for-the-badge&color=233B30&logo=github"/>
+<img src="https://img.shields.io/github/stars/tusarmallick27?label=TOTAL%20STARS&style=for-the-badge&color=C18A63&logo=github"/><br/><br/>
+
+◈ GITHUB PERFORMANCE
+
+<img src="https://github-readme-stats.vercel.app/api?username=tusarmallick27&show_icons=true&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&icon_color=C18A63&ring_color=C18A63&include_all_commits=true" width="95%" /><br/>◈ CONTRIBUTION STREAK
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=tusarmallick27&theme=transparent&hide_border=true&background=101D19&stroke=536B48&ring=C6A477&fire=C18A63&currStreakLabel=D8CBAA&sideLabels=D8CBAA&dates=9A8055" width="95%" /><br/>◈ LANGUAGE DISTRIBUTION
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusarmallick27&layout=donut-vertical&hide_border=true&bg_color=101D19&title_color=D8CBAA&text_color=C6A477&langs_count=8" height="230"/><br/>◈ CONTRIBUTION ACTIVITY GRAPH
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tusarmallick27&bg_color=101D19&color=D8CBAA&line=C18A63&point=C6A477&area=true&hide_border=true&custom_title=THE%20DEVELOPER%20ACTIVITY%20TIMELINE" width="100%"/></div>---
+
+04 — THE CONTRIBUTION UNIVERSE
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=17&duration=1700&pause=450&color=C18A63&center=true&vCenter=true&width=700&lines=SMALL+STEPS.+CONSISTENT+PROGRESS.;THE+JOURNEY+NEVER+STOPS.;KEEP+THE+GREEN+ALIVE."/><br/><img src="https://raw.githubusercontent.com/tusarmallick27/tusarmallick27/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/><sub>✦ EVERY SQUARE REPRESENTS A STEP IN THE JOURNEY ✦</sub>
+
+</div>---
+
+05 — ACHIEVEMENTS & EXPERIENCES
+
+MILESTONE| EXPERIENCE
+🏆 Hackathon| Smart India Hackathon participation
+💻 Development| Building practical web applications
+🤖 AI Exploration| Experimenting with AI-powered features
+🚀 Projects| Turning ideas into working products
+🌱 Learning| Continuously developing technical skills
 
 ---
 
-<div align="center">
+06 — THE CURRENT MISSION
 
-## 𝗙𝗜𝗡𝗗 𝗠𝗘 𝗢𝗡𝗟𝗜𝗡𝗘
-
-<a href="https://github.com/tusarmallick27"><img src="https://img.shields.io/badge/GitHub-233B30?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.instagram.com/mystnx.tusar_/"><img src="https://img.shields.io/badge/Instagram-BB795D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.linkedin.com/in/tusar-mallick-07a149430/"><img src="https://img.shields.io/badge/LinkedIn-536B48?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:mallicktusar2007@gmail.com"><img src="https://img.shields.io/badge/Email-9A8055?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=tusarmallick27&label=PROFILE%20VIEWS&color=536B48&style=for-the-badge" alt="Profile views" />
-
-</div>
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=18&duration=1800&pause=450&color=C6A477&center=true&vCenter=true&width=750&lines=CHAPTER+IN+PROGRESS...;BUILDING+BETTER+EVERY+DAY.;EXPLORING+WHAT'S+POSSIBLE."/></div>DOMAIN| CURRENT OBJECTIVE
+Programming| Strengthen problem-solving fundamentals
+Development| Build polished digital experiences
+AI/ML| Understand intelligent systems
+Projects| Develop practical solutions
+Open Source| Learn and collaborate
 
 ---
 
-<div align="center">
+07 — BEYOND THE SCREEN
 
-## 𝗧𝗛𝗘 𝗧𝗢𝗢𝗟𝗕𝗢𝗫
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=15&duration=1800&pause=500&color=C18A63&center=true&vCenter=true&width=550&lines=CREATIVITY+DOESN'T+END+WITH+CODE."/><br/>⚽ FOOTBALL　 ·　🎸 GUITAR　 ·　🎧 MUSIC　 ·　🎬 MOVIES
 
-<sub>TOOLS I USE · TECHNOLOGIES I EXPLORE</sub>
+Different passions. One creative mind.
 
-### PROGRAMMING
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python&theme=dark" alt="Programming languages" />
+</div>---
 
-### WEB & DESIGN
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,figma&theme=dark" alt="Web and design tools" />
+08 — CONNECT WITH THE CREATOR
 
-### PLATFORMS & TOOLS
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,aws,firebase&theme=dark" alt="Platforms and tools" />
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=16&duration=1700&pause=450&color=C6A477&center=true&vCenter=true&width=650&lines=LET'S+CONNECT.;LET'S+COLLABORATE.;LET'S+CREATE+SOMETHING+MEANINGFUL."/><br/><a href="https://github.com/tusarmallick27">
+<img src="https://img.shields.io/badge/GITHUB-233B30?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/tusar-mallick-07a149430/">
+<img src="https://img.shields.io/badge/LINKEDIN-536B48?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.instagram.com/mystnx.tusar_/">
+<img src="https://img.shields.io/badge/INSTAGRAM-C18A63?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="mailto:mallicktusar2007@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-9A8055?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a><br/><br/>
 
-### AI ECOSYSTEM
-<img src="https://img.shields.io/badge/Google%20AI%20Studio-536B48?style=for-the-badge&logo=google&logoColor=white" alt="Google AI Studio" />
-<img src="https://img.shields.io/badge/Claude-9A8055?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:536B48,50:233B30,100:101D19&text=KEEP%20BUILDING.&fontColor=D8CBAA&fontSize=30&fontAlignY=65"/>TUSAR MALLICK
 
-</div>
+"IDEAS"　→　"EXPERIMENTS"　→　"INNOVATION"
 
----
-
-<div align="center">
-
-## 𝗧𝗛𝗘 𝗗𝗘𝗩𝗘𝗟𝗢𝗣𝗘𝗥 𝗟𝗢𝗚
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=16&duration=2000&pause=500&color=C6A477&center=true&vCenter=true&width=760&lines=EVERY+COMMIT+TELLS+A+STORY;PROGRESS+OVER+PERFECTION;ONE+LINE+OF+CODE+AT+A+TIME" alt="Developer log animation" />
-
-### CONTRIBUTION STREAK
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tusarmallick27&theme=transparent&hide_border=true&background=101D19&stroke=536B48&ring=C6A477&fire=BB795D&currStreakLabel=D8CBAA&sideLabels=D8CBAA&dates=9A8055" width="95%" alt="GitHub contribution streak" />
-
-### CONTRIBUTION SNAKE
-
-<img src="https://raw.githubusercontent.com/tusarmallick27/tusarmallick27/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
-
-</div>
-
----
-
-## 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧𝗦 & 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
-
-- 🏆 Participated in Smart India Hackathon (SIH) as a first-year engineering student.
-- 🚀 Building practical web applications and experimenting with AI-powered features.
-- 💡 Exploring modern development tools, backend services and deployment workflows.
-- 🌱 Continuously learning through experimentation and hands-on development.
-
----
-
-<div align="center">
-
-## 𝗖𝗨𝗥𝗥𝗘𝗡𝗧 𝗖𝗛𝗔𝗣𝗧𝗘𝗥
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=17&duration=1900&pause=500&color=C6A477&center=true&vCenter=true&width=760&lines=LEARN+BY+BUILDING;EXPLORE+THE+UNKNOWN;TURN+IDEAS+INTO+REALITY" alt="Current chapter animation" />
-
-</div>
-
-| FOCUS | MISSION |
-|:--|:--|
-| 💻 Programming | Strengthen fundamentals |
-| 🌐 Development | Create better web experiences |
-| 🤖 AI/ML | Explore intelligent technology |
-| 🚀 Projects | Build useful solutions |
-| 🌍 Open source | Learn through collaboration |
-
----
-
-<div align="center">
-
-## 𝗔 𝗡𝗢𝗧𝗘 𝗙𝗥𝗢𝗠 𝗧𝗛𝗘 𝗪𝗢𝗥𝗞𝗦𝗛𝗢𝗣
-
-<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=19&duration=2100&pause=550&color=D8CBAA&center=true&vCenter=true&width=820&lines=START+SMALL.+THINK+BIG.;CREATE+WITH+PURPOSE.;KEEP+LEARNING.+KEEP+BUILDING." alt="Closing message animation" />
-
-<br/>
-
-`IDEA`　→　`EXPERIMENT`　→　`CREATE`　→　`IMPROVE`
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:172B27,30:536B48,65:C18A63,100:D8CBAA" width="85%" />
-
-### 𝗧𝗨𝗦𝗔𝗥 𝗠𝗔𝗟𝗟𝗜𝗖K
-
-**ASPIRING SOFTWARE DEVELOPER · AI/ML ENTHUSIAST**
-
-<sub>© 2026 · MADE WITH CURIOSITY, CREATIVITY & CODE</sub>
+<sub>© 2026 · BUILT WITH CURIOSITY, CREATIVITY & CODE</sub>
 
 </div>
